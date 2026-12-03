@@ -1,0 +1,12 @@
+{
+  "system": "Technical Impact Assessment System",
+  "assessments": [
+    {"incident_id": "INC001", "impact_level": "Moderate"},
+    {"incident_id": "INC002", "impact_level": "Critical"},
+    {"incident_id": "INC003", "impact_level": "Serious"},
+    {"incident_id": "INC004", "impact_level": "Minor"},
+    {"incident_id": "INC005", "impact_level": "Serious"},
+    {"incident_id": "INC007", "impact_level": "Minor"},
+    {"incident_id": "INC008", "impact_level": "Critical"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "system": "Incident Registration System",
+  "incidents": [
+    {"incident_id": "INC001", "requester": "Sarah", "service_affected": "Student Portal", "affected_users": "One user"},
+    {"incident_id": "INC002", "requester": "James", "service_affected": "Learning Management System", "affected_users": "Multiple users"},
+    {"incident_id": "INC003", "requester": "Mei", "service_affected": "Campus Wi-fi", "affected_users": "Multiple users"},
+    {"incident_id": "INC004", "requester": "Raj", "service_affected": "Printing Service", "affected_users": "One user"},
+    {"incident_id": "INC005", "requester": "Nora", "service_affected": "Examination System", "affected_users": "Multiple users"},
+    {"incident_id": "INC006", "requester": "Alex", "service_affected": "Library Database", "affected_users": "One user"},
+    {"incident_id": "INC007", "requester": "Ken", "service_affected": "Email Service", "affected_users": "Multiple users"},
+    {"incident_id": "INC008", "requester": "Raj", "service_affected": "VPN Access", "affected_users": "Multiple users"}
+  ]
+}
